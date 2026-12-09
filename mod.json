@@ -1,0 +1,25 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "yourname.rl-state-server",
+	"name": "RL State Server",
+	"version": "v0.1.0",
+	"developer": "yourname",
+	"description": "Streams player state over a local TCP socket and accepts jump/reset commands, for reinforcement learning.",
+	"tags": ["developer", "utility"],
+	"settings": {
+		"port": {
+			"type": "int",
+			"name": "Port",
+			"description": "Local TCP port the state server listens on (restart the game after changing).",
+			"default": 5555,
+			"min": 1024,
+			"max": 65535
+		}
+	}
+}
